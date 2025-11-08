@@ -1,0 +1,4 @@
+# ignore environment & secret files
+.env
+*.key
+*.pem
